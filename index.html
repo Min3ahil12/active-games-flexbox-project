@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<title>Active Games</title>
+<style>.main-container {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+}
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        background: #d4f0e6;
+    }
+    .main-container {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 260px;
+  flex-shrink: 0;
+  background: #cdeee2;
+  padding: 40px 20px;
+}
+
+.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #b8b8d0;
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #4a6b63;
+}
+
+.profile-status {
+  font-size: 13px;
+  color: #8fa8a0;
+  margin-bottom: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.nav-links li {
+  color: #7a9690;
+  font-size: 16px;
+}
+
+.promo-banner {
+  margin-top: auto;
+  background: #5cc9a7;
+  color: white;
+  padding: 15px;
+  border-radius: 12px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 600;
+}
+.games-section {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 50px 60px;
+  gap: 20px;
+}
+
+.section-title {
+  color: #6f8f88;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.search-bar {
+  max-width: 350px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.6);
+  color: #8fa8a0;
+  font-size: 14px;
+  outline: none;
+}
+
+.game-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  background: rgba(255,255,255,0.55);
+  border-radius: 16px;
+  padding: 18px 24px;
+}
+
+.game-cover {
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #37506b;
+  color: #cbd8e2;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.game-title {
+  color: #4a6b63;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.game-version {
+  color: #8fa8a0;
+  font-size: 13px;
+}
+.progress-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.progress-track {
+  flex-grow: 1;
+  height: 8px;
+  background: #dfe9e5;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 60%;
+  background: #3fbf95;
+  border-radius: 6px;
+}
+
+.progress-percent {
+  color: #6f8f88;
+  font-size: 13px;
+  font-weight: 600;
+}
+</style>
+    </head>
+<body>
+
+
+<div class="main-container">
+  <div class="sidebar">
+    <div class="profile-pic">👩🏻</div>
+    <div class="profile-name">Minahil</div>
+    <div class="profile-status">Pro Member</div>
+
+    <ul class="nav-links">
+      <li>▶ Streams</li>
+      <li>⏱ Games</li>
+      <li>🆕 New</li>
+      <li>📚 Library</li>
+    </ul>
+
+    <div class="promo-banner">
+      Join pro for free games. 🎮
+    </div>
+  </div><div class="games-section">
+    <h1 class="section-title">Active Games</h1>
+    <input type="text" class="search-bar" placeholder="Search games...">
+
+    <div class="game-card">
+      <div class="game-cover">VALHALLA</div>
+      <div class="game-info">
+        <div class="game-title">Assassins Creed Valhalla</div>
+        <div class="game-version"><div class="game-info">
+  <div class="progress-row">
+    <div class="progress-track">
+      <div class="progress-fill"></div>
+    </div>
+    <div class="progress-percent">60%</div>
+  </div>
+</div>PS5 Version</div>
+      </div>
+    </div>
+    <div class="game-card">
+    <div class="game-cover">VALHALLA</div>
+    <div class="game-info">
+      <div class="game-title">Assassins Creed Valhalla</div>
+      <div class="game-version">PS5 Version</div>
+      <div class="progress-row">
+        <div class="progress-track"><div class="progress-fill"></div></div>
+        <div class="progress-percent">60%</div>
+      </div>
+    </div>
+  </div>
+
+
+<div class="game-card">
+    <div class="game-cover">VALHALLA</div>
+    <div class="game-info">
+      <div class="game-title">Assassins Creed Valhalla</div>
+      <div class="game-version">PS5 Version</div>
+      <div class="progress-row">
+        <div class="progress-track"><div class="progress-fill"></div></div>
+        <div class="progress-percent">60%</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+  
+        
+      
+    
+
+  </div>
+</div>
+
+</body>
+</html>
